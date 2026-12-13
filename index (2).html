@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jupiter Incident: Black Box (prototype)</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:"Segoe UI",system-ui,Arial,sans-serif;color:#d8dee9}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+  #start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;background:radial-gradient(ellipse at 50% 30%,#101a2a 0%,#03040a 70%);z-index:10}
+  #start.hidden{display:none}
+  #start h1{font-weight:300;letter-spacing:.12em;font-size:clamp(22px,4vw,44px);margin:0 0 12px;color:#e8eef7}
+  #start p{max-width:640px;color:#9aa6b8;line-height:1.55;font-size:clamp(13px,1.5vw,16px)}
+  #start button{margin:6px;padding:12px 26px;font-size:16px;background:#162031;color:#e8eef7;border:1px solid #3a4a62;border-radius:8px;cursor:pointer;min-width:200px}
+  #start button:hover:not(:disabled){background:#22314a}
+  #start button:disabled{opacity:.4;cursor:default}
+  #status{display:block;margin-top:18px;color:#6e7b90;font-size:13px;max-width:640px;line-height:1.5}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="start">
+  <h1>JUPITER INCIDENT: BLACK BOX</h1>
+  <p>November 2011. The survey ship <i>Meridian Tern</i> was livestreamed to the world on its way to Europa. Then the signal changed. You wake alone in the medbay, the lights red, the stream still running. Something in the fuse hall is listening.</p>
+  <div>
+    <button id="btnVR">Enter VR (Quest Browser)</button>
+    <button id="btnDesk">Play on desktop</button>
+  </div>
+  <small id="status">Loading…</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="core.js"></script>
+<script src="world.js"></script>
+<script src="dialogue.js"></script>
+<script src="story.js"></script>
+<script src="hud.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
